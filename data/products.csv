@@ -1,0 +1,259 @@
+store_location,time_period,product_type,units_sold
+Astoria,Morning,Barista Espresso,3288
+Astoria,Morning,Biscotti,857
+Astoria,Morning,Black tea,52
+Astoria,Morning,Brewed Black tea,2523
+Astoria,Morning,Brewed Chai tea,4034
+Astoria,Morning,Brewed Green tea,1253
+Astoria,Morning,Brewed herbal tea,2508
+Astoria,Morning,Chai tea,70
+Astoria,Morning,Clothing,58
+Astoria,Morning,Drinking Chocolate,38
+Astoria,Morning,Drip coffee,1942
+Astoria,Morning,Espresso Beans,63
+Astoria,Morning,Gourmet Beans,78
+Astoria,Morning,Gourmet brewed coffee,4182
+Astoria,Morning,Green beans,28
+Astoria,Morning,Green tea,24
+Astoria,Morning,Herbal tea,57
+Astoria,Morning,Hot chocolate,2654
+Astoria,Morning,House blend Beans,25
+Astoria,Morning,Housewares,102
+Astoria,Morning,Organic Beans,50
+Astoria,Morning,Organic Chocolate,33
+Astoria,Morning,Organic brewed coffee,1863
+Astoria,Morning,Pastry,1194
+Astoria,Morning,Premium Beans,49
+Astoria,Morning,Premium brewed coffee,1934
+Astoria,Morning,Regular syrup,1194
+Astoria,Morning,Scone,1397
+Astoria,Morning,Sugar free syrup,406
+Astoria,Midday,Barista Espresso,2035
+Astoria,Midday,Biscotti,566
+Astoria,Midday,Black tea,9
+Astoria,Midday,Brewed Black tea,1652
+Astoria,Midday,Brewed Chai tea,2619
+Astoria,Midday,Brewed Green tea,856
+Astoria,Midday,Brewed herbal tea,1764
+Astoria,Midday,Chai tea,29
+Astoria,Midday,Clothing,29
+Astoria,Midday,Drinking Chocolate,11
+Astoria,Midday,Drip coffee,1304
+Astoria,Midday,Espresso Beans,4
+Astoria,Midday,Gourmet Beans,18
+Astoria,Midday,Gourmet brewed coffee,2220
+Astoria,Midday,Green tea,6
+Astoria,Midday,Herbal tea,11
+Astoria,Midday,Hot chocolate,1791
+Astoria,Midday,House blend Beans,8
+Astoria,Midday,Housewares,28
+Astoria,Midday,Organic Beans,21
+Astoria,Midday,Organic Chocolate,7
+Astoria,Midday,Organic brewed coffee,1286
+Astoria,Midday,Pastry,493
+Astoria,Midday,Premium Beans,23
+Astoria,Midday,Premium brewed coffee,1262
+Astoria,Midday,Regular syrup,203
+Astoria,Midday,Scone,928
+Astoria,Midday,Sugar free syrup,81
+Astoria,Late day,Barista Espresso,2022
+Astoria,Late day,Biscotti,532
+Astoria,Late day,Black tea,24
+Astoria,Late day,Brewed Black tea,1716
+Astoria,Late day,Brewed Chai tea,2653
+Astoria,Late day,Brewed Green tea,789
+Astoria,Late day,Brewed herbal tea,1681
+Astoria,Late day,Chai tea,21
+Astoria,Late day,Clothing,24
+Astoria,Late day,Drinking Chocolate,11
+Astoria,Late day,Drip coffee,1331
+Astoria,Late day,Espresso Beans,30
+Astoria,Late day,Gourmet Beans,36
+Astoria,Late day,Gourmet brewed coffee,2536
+Astoria,Late day,Green beans,12
+Astoria,Late day,Green tea,12
+Astoria,Late day,Herbal tea,29
+Astoria,Late day,Hot chocolate,1906
+Astoria,Late day,House blend Beans,13
+Astoria,Late day,Housewares,38
+Astoria,Late day,Organic Beans,20
+Astoria,Late day,Organic Chocolate,10
+Astoria,Late day,Organic brewed coffee,1195
+Astoria,Late day,Pastry,565
+Astoria,Late day,Premium Beans,24
+Astoria,Late day,Premium brewed coffee,1255
+Astoria,Late day,Regular syrup,242
+Astoria,Late day,Scone,964
+Astoria,Late day,Sugar free syrup,80
+Hell's Kitchen,Morning,Barista Espresso,5130
+Hell's Kitchen,Morning,Biscotti,1165
+Hell's Kitchen,Morning,Black tea,60
+Hell's Kitchen,Morning,Brewed Black tea,3188
+Hell's Kitchen,Morning,Brewed Chai tea,4762
+Hell's Kitchen,Morning,Brewed Green tea,1624
+Hell's Kitchen,Morning,Brewed herbal tea,3147
+Hell's Kitchen,Morning,Chai tea,136
+Hell's Kitchen,Morning,Clothing,24
+Hell's Kitchen,Morning,Drinking Chocolate,77
+Hell's Kitchen,Morning,Drip coffee,2375
+Hell's Kitchen,Morning,Espresso Beans,108
+Hell's Kitchen,Morning,Gourmet Beans,84
+Hell's Kitchen,Morning,Gourmet brewed coffee,4555
+Hell's Kitchen,Morning,Green beans,42
+Hell's Kitchen,Morning,Green tea,35
+Hell's Kitchen,Morning,Herbal tea,106
+Hell's Kitchen,Morning,Hot chocolate,3069
+Hell's Kitchen,Morning,House blend Beans,66
+Hell's Kitchen,Morning,Housewares,59
+Hell's Kitchen,Morning,Organic Beans,92
+Hell's Kitchen,Morning,Organic Chocolate,52
+Hell's Kitchen,Morning,Organic brewed coffee,2513
+Hell's Kitchen,Morning,Pastry,1623
+Hell's Kitchen,Morning,Premium Beans,194
+Hell's Kitchen,Morning,Premium brewed coffee,2111
+Hell's Kitchen,Morning,Regular syrup,1847
+Hell's Kitchen,Morning,Scone,2254
+Hell's Kitchen,Morning,Sugar free syrup,557
+Hell's Kitchen,Midday,Barista Espresso,2036
+Hell's Kitchen,Midday,Biscotti,312
+Hell's Kitchen,Midday,Black tea,23
+Hell's Kitchen,Midday,Brewed Black tea,1160
+Hell's Kitchen,Midday,Brewed Chai tea,1816
+Hell's Kitchen,Midday,Brewed Green tea,702
+Hell's Kitchen,Midday,Brewed herbal tea,1215
+Hell's Kitchen,Midday,Chai tea,29
+Hell's Kitchen,Midday,Drinking Chocolate,13
+Hell's Kitchen,Midday,Drip coffee,921
+Hell's Kitchen,Midday,Espresso Beans,13
+Hell's Kitchen,Midday,Gourmet Beans,16
+Hell's Kitchen,Midday,Gourmet brewed coffee,1954
+Hell's Kitchen,Midday,Green beans,6
+Hell's Kitchen,Midday,Green tea,7
+Hell's Kitchen,Midday,Herbal tea,18
+Hell's Kitchen,Midday,Hot chocolate,1256
+Hell's Kitchen,Midday,House blend Beans,12
+Hell's Kitchen,Midday,Housewares,16
+Hell's Kitchen,Midday,Organic Beans,37
+Hell's Kitchen,Midday,Organic Chocolate,18
+Hell's Kitchen,Midday,Organic brewed coffee,986
+Hell's Kitchen,Midday,Pastry,319
+Hell's Kitchen,Midday,Premium Beans,15
+Hell's Kitchen,Midday,Premium brewed coffee,793
+Hell's Kitchen,Midday,Regular syrup,374
+Hell's Kitchen,Midday,Scone,603
+Hell's Kitchen,Midday,Sugar free syrup,173
+Hell's Kitchen,Late day,Barista Espresso,1898
+Hell's Kitchen,Late day,Biscotti,381
+Hell's Kitchen,Late day,Black tea,36
+Hell's Kitchen,Late day,Brewed Black tea,1316
+Hell's Kitchen,Late day,Brewed Chai tea,2177
+Hell's Kitchen,Late day,Brewed Green tea,680
+Hell's Kitchen,Late day,Brewed herbal tea,1193
+Hell's Kitchen,Late day,Chai tea,16
+Hell's Kitchen,Late day,Drinking Chocolate,25
+Hell's Kitchen,Late day,Drip coffee,1046
+Hell's Kitchen,Late day,Espresso Beans,24
+Hell's Kitchen,Late day,Gourmet Beans,18
+Hell's Kitchen,Late day,Gourmet brewed coffee,1963
+Hell's Kitchen,Late day,Green beans,11
+Hell's Kitchen,Late day,Green tea,2
+Hell's Kitchen,Late day,Herbal tea,17
+Hell's Kitchen,Late day,Hot chocolate,1347
+Hell's Kitchen,Late day,House blend Beans,11
+Hell's Kitchen,Late day,Housewares,20
+Hell's Kitchen,Late day,Organic Beans,33
+Hell's Kitchen,Late day,Organic Chocolate,12
+Hell's Kitchen,Late day,Organic brewed coffee,1019
+Hell's Kitchen,Late day,Pastry,358
+Hell's Kitchen,Late day,Premium Beans,8
+Hell's Kitchen,Late day,Premium brewed coffee,920
+Hell's Kitchen,Late day,Regular syrup,478
+Hell's Kitchen,Late day,Scone,663
+Hell's Kitchen,Late day,Sugar free syrup,167
+Lower Manhattan,Morning,Barista Espresso,5152
+Lower Manhattan,Morning,Biscotti,1214
+Lower Manhattan,Morning,Black tea,76
+Lower Manhattan,Morning,Brewed Black tea,3623
+Lower Manhattan,Morning,Brewed Chai tea,5042
+Lower Manhattan,Morning,Brewed Green tea,1791
+Lower Manhattan,Morning,Brewed herbal tea,3658
+Lower Manhattan,Morning,Chai tea,83
+Lower Manhattan,Morning,Clothing,57
+Lower Manhattan,Morning,Drinking Chocolate,73
+Lower Manhattan,Morning,Drip coffee,2428
+Lower Manhattan,Morning,Espresso Beans,56
+Lower Manhattan,Morning,Gourmet Beans,70
+Lower Manhattan,Morning,Gourmet brewed coffee,5023
+Lower Manhattan,Morning,Green beans,24
+Lower Manhattan,Morning,Green tea,49
+Lower Manhattan,Morning,Herbal tea,49
+Lower Manhattan,Morning,Hot chocolate,3461
+Lower Manhattan,Morning,House blend Beans,39
+Lower Manhattan,Morning,Housewares,190
+Lower Manhattan,Morning,Organic Beans,130
+Lower Manhattan,Morning,Organic Chocolate,49
+Lower Manhattan,Morning,Organic brewed coffee,2593
+Lower Manhattan,Morning,Pastry,1594
+Lower Manhattan,Morning,Premium Beans,60
+Lower Manhattan,Morning,Premium brewed coffee,2554
+Lower Manhattan,Morning,Regular syrup,2276
+Lower Manhattan,Morning,Scone,2263
+Lower Manhattan,Morning,Sugar free syrup,941
+Lower Manhattan,Midday,Barista Espresso,2035
+Lower Manhattan,Midday,Biscotti,478
+Lower Manhattan,Midday,Black tea,11
+Lower Manhattan,Midday,Brewed Black tea,1384
+Lower Manhattan,Midday,Brewed Chai tea,2044
+Lower Manhattan,Midday,Brewed Green tea,625
+Lower Manhattan,Midday,Brewed herbal tea,1368
+Lower Manhattan,Midday,Chai tea,35
+Lower Manhattan,Midday,Clothing,24
+Lower Manhattan,Midday,Drinking Chocolate,13
+Lower Manhattan,Midday,Drip coffee,923
+Lower Manhattan,Midday,Espresso Beans,12
+Lower Manhattan,Midday,Gourmet Beans,26
+Lower Manhattan,Midday,Gourmet brewed coffee,2268
+Lower Manhattan,Midday,Green beans,3
+Lower Manhattan,Midday,Green tea,7
+Lower Manhattan,Midday,Herbal tea,11
+Lower Manhattan,Midday,Hot chocolate,1265
+Lower Manhattan,Midday,House blend Beans,3
+Lower Manhattan,Midday,Housewares,58
+Lower Manhattan,Midday,Organic Beans,36
+Lower Manhattan,Midday,Organic Chocolate,31
+Lower Manhattan,Midday,Organic brewed coffee,957
+Lower Manhattan,Midday,Pastry,507
+Lower Manhattan,Midday,Premium Beans,29
+Lower Manhattan,Midday,Premium brewed coffee,924
+Lower Manhattan,Midday,Regular syrup,590
+Lower Manhattan,Midday,Scone,929
+Lower Manhattan,Midday,Sugar free syrup,256
+Lower Manhattan,Late day,Barista Espresso,1347
+Lower Manhattan,Late day,Biscotti,283
+Lower Manhattan,Late day,Black tea,12
+Lower Manhattan,Late day,Brewed Black tea,900
+Lower Manhattan,Late day,Brewed Chai tea,1103
+Lower Manhattan,Late day,Brewed Green tea,377
+Lower Manhattan,Late day,Brewed herbal tea,794
+Lower Manhattan,Late day,Chai tea,24
+Lower Manhattan,Late day,Clothing,5
+Lower Manhattan,Late day,Drinking Chocolate,5
+Lower Manhattan,Late day,Drip coffee,621
+Lower Manhattan,Late day,Espresso Beans,9
+Lower Manhattan,Late day,Gourmet Beans,20
+Lower Manhattan,Late day,Gourmet brewed coffee,1272
+Lower Manhattan,Late day,Green beans,8
+Lower Manhattan,Late day,Green tea,17
+Lower Manhattan,Late day,Herbal tea,7
+Lower Manhattan,Late day,Hot chocolate,708
+Lower Manhattan,Late day,House blend Beans,6
+Lower Manhattan,Late day,Housewares,44
+Lower Manhattan,Late day,Organic Beans,1
+Lower Manhattan,Late day,Organic Chocolate,9
+Lower Manhattan,Late day,Organic brewed coffee,600
+Lower Manhattan,Late day,Pastry,308
+Lower Manhattan,Late day,Premium Beans,4
+Lower Manhattan,Late day,Premium brewed coffee,678
+Lower Manhattan,Late day,Regular syrup,402
+Lower Manhattan,Late day,Scone,464
+Lower Manhattan,Late day,Sugar free syrup,244
